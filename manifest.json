@@ -1,0 +1,24 @@
+{
+  "name": "SkyBoost",
+  "short_name": "SkyBoost",
+  "description": "Boostez vos reseaux sociaux facilement",
+  "start_url": "https://www.skyboost.me/accueil.php",
+  "scope": "https://www.skyboost.me/",
+  "display": "standalone",
+  "background_color": "#FF7800",
+  "theme_color": "#FF7800",
+  "icons": [
+    {
+      "src": "https://www.skyboost.me/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://www.skyboost.me/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
